@@ -1,5 +1,11 @@
 # EcoMonitor
 
+## Live app and project guide
+
+- [Open the published Vercel app](https://ecomonitor-seven.vercel.app/)
+- [Download the Word project report](./docs/project-report.docx?raw=true)
+
+
 Developed by Mr E HEMANATHAN
 
 Review synthetic PM2.5, PM10 and NO₂ measurements by location.
